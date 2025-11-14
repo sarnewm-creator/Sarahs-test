@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dance & Gemstones — A Story for Little Stars</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="app">
+    <header>
+      <h1 id="title">Luna's Dance & the Magical Gemstones</h1>
+      <div id="controls">
+        <button id="narrationToggle" aria-pressed="false">🔊 Narration: On</button>
+        <button id="reset">🔁 Reset</button>
+      </div>
+    </header>
+
+    <section id="stage" aria-live="polite">
+      <div id="scene">
+        <!-- Simple dancer representation -->
+        <div id="dancer" role="img" aria-label="Luna the dancer">
+          <div class="head">😊</div>
+          <div class="body"></div>
+          <div class="arm left"></div>
+          <div class="arm right"></div>
+          <div class="leg left"></div>
+          <div class="leg right"></div>
+        </div>
+
+        <!-- Gems will be created dynamically here -->
+        <div id="gems-area" aria-hidden="true"></div>
+      </div>
+
+      <aside id="story-box">
+        <p id="narration">Welcome! Tap a dance move to help Luna collect magical gemstones. Each move might uncover a gem. Collect all five to make a sparkly necklace!</p>
+
+        <div id="moves">
+          <button class="move" data-move="twirl">🌪️ Twirl</button>
+          <button class="move" data-move="jump">🦘 Jump</button>
+          <button class="move" data-move="clap">👏 Clap</button>
+        </div>
+
+        <div id="hint">Tip: Try different moves — each one can find different gemstones.</div>
+      </aside>
+    </section>
+
+    <footer>
+      <div id="inventory" aria-label="Gemstone collection">
+        <div class="inv-title">Collected Gems</div>
+        <div id="gems-inventory" role="list" aria-live="polite"></div>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
